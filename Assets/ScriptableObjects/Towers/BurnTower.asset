@@ -15,12 +15,12 @@ MonoBehaviour:
   displayName: Burn Tower
   prefab: {fileID: 9215399825038353361, guid: c8341e1a48cc95740bdaeeda9d6509b4, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
-  cost: 100
-  sellValue: 75
-  range: 5
-  fireRate: 5
-  damage: 0
-  projectileSpeed: 5
+  cost: 500
+  sellValue: 300
+  range: 3
+  fireRate: 18
+  damage: 1
+  projectileSpeed: 15
   targetMode: 0
   effectType: 5
   slowMultiplier: 0.1
@@ -32,9 +32,9 @@ MonoBehaviour:
   splashDamage: 10
   splashImpactPrefab: {fileID: 827713800285731280, guid: c339da8396c4b5c49b767d055b6d8b98, type: 3}
   stunDuration: 1
-  burnDamagePerTick: 5
-  burnDuration: 2
-  burnTickRate: 0.5
+  burnDamagePerTick: 1
+  burnDuration: 3
+  burnTickRate: 0.2
   resourceGain: 5
   resourceInterval: 5
   upgradeLevels:
