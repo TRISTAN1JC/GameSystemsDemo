@@ -1656,8 +1656,8 @@ MonoBehaviour:
   waves:
   - {fileID: 11400000, guid: 42ed8e6a65bca5743adf212a41ae7eaf, type: 2}
   - {fileID: 11400000, guid: f798bcb5042d9904996373f5f5834683, type: 2}
-  - {fileID: 11400000, guid: f798bcb5042d9904996373f5f5834683, type: 2}
-  - {fileID: 11400000, guid: f798bcb5042d9904996373f5f5834683, type: 2}
+  - {fileID: 11400000, guid: c59bd5227a5c4064d96a89eed9523389, type: 2}
+  - {fileID: 11400000, guid: 955947c3e2c683a49a28e033fc03938e, type: 2}
   - {fileID: 11400000, guid: f798bcb5042d9904996373f5f5834683, type: 2}
   - {fileID: 11400000, guid: f798bcb5042d9904996373f5f5834683, type: 2}
   - {fileID: 11400000, guid: f798bcb5042d9904996373f5f5834683, type: 2}

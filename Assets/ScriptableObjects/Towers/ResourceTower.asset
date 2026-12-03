@@ -15,8 +15,8 @@ MonoBehaviour:
   displayName: Resource Tower
   prefab: {fileID: 9215399825038353361, guid: 3aa49dac0a4b5ec46836b06f3e538871, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
-  cost: 95
-  sellValue: 5
+  cost: 105
+  sellValue: 15
   range: 0
   fireRate: 0
   damage: 0
@@ -35,8 +35,8 @@ MonoBehaviour:
   burnDamagePerTick: 5
   burnDuration: 2
   burnTickRate: 0.5
-  resourceGain: 10
-  resourceInterval: 12
+  resourceGain: 11
+  resourceInterval: 10
   upgradeLevels:
   - levelName: Level 2
     upgradeCost: 100
