@@ -543,7 +543,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 467f47394ca10964eb18493ea4e1c99d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ResourceManager
-  startingResources: 100
+  startingResources: 1000
   resourcesText: {fileID: 1526947618}
 --- !u!1 &265142204
 GameObject:
@@ -1654,16 +1654,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WaveSpawner
   waves:
-  - {fileID: 11400000, guid: 42ed8e6a65bca5743adf212a41ae7eaf, type: 2}
+  - {fileID: 11400000, guid: 7544bd347bdaf794bb78c4b831e72df5, type: 2}
   - {fileID: 11400000, guid: f798bcb5042d9904996373f5f5834683, type: 2}
   - {fileID: 11400000, guid: c59bd5227a5c4064d96a89eed9523389, type: 2}
   - {fileID: 11400000, guid: 955947c3e2c683a49a28e033fc03938e, type: 2}
-  - {fileID: 11400000, guid: f798bcb5042d9904996373f5f5834683, type: 2}
-  - {fileID: 11400000, guid: f798bcb5042d9904996373f5f5834683, type: 2}
-  - {fileID: 11400000, guid: f798bcb5042d9904996373f5f5834683, type: 2}
-  - {fileID: 11400000, guid: f798bcb5042d9904996373f5f5834683, type: 2}
-  - {fileID: 11400000, guid: f798bcb5042d9904996373f5f5834683, type: 2}
-  - {fileID: 11400000, guid: f798bcb5042d9904996373f5f5834683, type: 2}
+  - {fileID: 11400000, guid: bce3bd2df119e324795aceecae8fa5ac, type: 2}
+  - {fileID: 11400000, guid: 7544bd347bdaf794bb78c4b831e72df5, type: 2}
+  - {fileID: 11400000, guid: efef95a688e8ca34fb4270c5eb73026f, type: 2}
+  - {fileID: 11400000, guid: 4929e57bdef70f84eac175d2bad92cda, type: 2}
+  - {fileID: 11400000, guid: f56c1bfa3e037014e827fdfc287f496c, type: 2}
+  - {fileID: 11400000, guid: d255a0c23210bdc42ad9a7dfd1b2843d, type: 2}
   spawnPoint: {fileID: 2067585770}
   pathPoints:
   - {fileID: 307475428}
