@@ -25,9 +25,9 @@ MonoBehaviour:
   effectType: 2
   slowMultiplier: 0.1
   slowDuration: 2
-  poisonDamagePerTick: 5
-  poisonDuration: 5
-  poisonTickRate: 0.5
+  poisonDamagePerTick: 6
+  poisonDuration: 10
+  poisonTickRate: 2
   splashRadius: 1.5
   splashDamage: 10
   splashImpactPrefab: {fileID: 827713800285731280, guid: c339da8396c4b5c49b767d055b6d8b98, type: 3}

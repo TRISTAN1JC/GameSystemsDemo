@@ -15,13 +15,13 @@ MonoBehaviour:
   displayName: Stun Tower
   prefab: {fileID: 9215399825038353361, guid: 8a0ac755d0038ce409be2e6e979a1bbe, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
-  cost: 750
-  sellValue: 475
-  range: 8.5
+  cost: 350
+  sellValue: 250
+  range: 8
   fireRate: 5
-  damage: 0
-  projectileSpeed: 5
-  targetMode: 0
+  damage: 1
+  projectileSpeed: 9
+  targetMode: 3
   effectType: 4
   slowMultiplier: 0.1
   slowDuration: 2

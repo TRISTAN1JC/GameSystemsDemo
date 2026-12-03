@@ -17,4 +17,4 @@ MonoBehaviour:
   maxHealth: 100
   moveSpeed: 1
   reward: 20
-  livesDamage: 1
+  livesDamage: 3
