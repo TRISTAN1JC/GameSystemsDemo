@@ -3652,7 +3652,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 649773f8e3d99aa4a8a3ad69a16a7b1e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthManager
-  startingHealth: 15
+  startingHealth: 20
   healthText: {fileID: 1123920597}
 --- !u!1 &1329827112
 GameObject:

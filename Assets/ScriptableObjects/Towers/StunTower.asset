@@ -15,12 +15,12 @@ MonoBehaviour:
   displayName: Stun Tower
   prefab: {fileID: 9215399825038353361, guid: 8a0ac755d0038ce409be2e6e979a1bbe, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
-  cost: 105
+  cost: 100
   sellValue: 40
   range: 5
-  fireRate: 2
+  fireRate: 1
   damage: 1
-  projectileSpeed: 10
+  projectileSpeed: 5
   targetMode: 3
   effectType: 4
   slowMultiplier: 0.1
@@ -31,7 +31,7 @@ MonoBehaviour:
   splashRadius: 1.5
   splashDamage: 10
   splashImpactPrefab: {fileID: 827713800285731280, guid: c339da8396c4b5c49b767d055b6d8b98, type: 3}
-  stunDuration: 0.5
+  stunDuration: 0.8
   burnDamagePerTick: 5
   burnDuration: 2
   burnTickRate: 0.5
